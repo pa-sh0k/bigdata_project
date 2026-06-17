@@ -2,8 +2,7 @@
 
 ```bash
 docker compose up --build -d 
-./scripts/submit_job.sh      
-./scripts/consume_output.sh 
+./scripts/submit_job.sh 
 ```
 
 ## Просмотр результата
